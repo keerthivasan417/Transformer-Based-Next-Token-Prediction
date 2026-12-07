@@ -156,9 +156,9 @@ Transformer-Next-Token-Prediction/
 
 ## 👨‍💻 Author
 
-**Someshwar M**
+**Keerthivasan M**
 
-GitHub: https://github.com/711524BCS163
+GitHub: https://github.com/keerthivasan417
 
 ## 📜 License
 
